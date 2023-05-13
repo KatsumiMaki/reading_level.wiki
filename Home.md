@@ -1,6 +1,6 @@
 # Welcome to the Reading Level Analysis Tool Wiki
 
-Our Reading Level Analysis Tool is a Python-based application designed to analyze and estimate the readability of text files using three different methodologies: The Flesch Reading Ease Score, The Power Sumner Kearl Formula, and the Gunning Fog Index. 
+Our Reading Level Analysis Tool is a Python-based application designed to analyze and estimate the readability of text files using three different methodologies: The Gunning Fog Index, the Flesch Reading Ease Score, and the Power Sumner Kearl Formula. 
 
 This tool can be incredibly beneficial for authors, educators, and content creators who wish to tailor their writing to a specific audience.
 
